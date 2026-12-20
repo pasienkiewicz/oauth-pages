@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>pi-backup: privacy policy</title>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 40rem; margin: 3rem auto; padding: 0 1rem; line-height: 1.5; color: #1f2328; }
+  h1 { font-size: 1.6rem; } h2 { font-size: 1.15rem; margin-top: 1.6rem; }
+  a { color: #0969da; }
+</style>
+</head>
+<body>
+<h1>pi-backup: privacy policy</h1>
+<p>Last updated: 20 December 2026. pi-backup is a personal app, used only by its owner, to back up
+their own Google Drive to their own Raspberry Pi. <a href="index.html">About pi-backup</a>.</p>
+
+<h2>What it accesses</h2>
+<p>With the owner's consent, pi-backup uses the Google Drive API with the read-only scope
+<code>https://www.googleapis.com/auth/drive.readonly</code>: it lists and downloads the files in the
+owner's My Drive. It never creates, changes or deletes anything in Google Drive, and it doesn't access
+any other Google service or data.</p>
+
+<h2>What happens to the data</h2>
+<p>The files are copied to the owner's Raspberry Pi at home, by <a href="https://rclone.org/">rclone</a>,
+and kept there as a backup. The login token is stored only on that Raspberry Pi. No data is sent to the
+app's author, to any server, or to any third party, and none is sold, shared, or used for advertising
+or any other purpose.</p>
+
+<h2>Who uses it</h2>
+<p>Only the owner of this app, with their own Google account. It isn't offered to anyone else.</p>
+
+<h2>Removing access and data</h2>
+<p>Access can be revoked at any time in the Google account, at
+<a href="https://myaccount.google.com/connections">Your connections to third-party apps &amp; services</a>.
+The backup copy is removed by deleting it from the Raspberry Pi.</p>
+
+<h2>Use of Google user data</h2>
+<p>pi-backup's use of information received from Google APIs adheres to the
+<a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
+including the Limited Use requirements.</p>
+
+<h2>Contact</h2>
+<p>Questions: open an issue in this site's repository,
+<a href="https://github.com/pasienkiewicz/pi-backup-oauth/issues">github.com/pasienkiewicz/pi-backup-oauth</a>.</p>
+</body>
+</html>
