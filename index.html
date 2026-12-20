@@ -3,23 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>pi-backup</title>
-<style>
-  body { font-family: system-ui, sans-serif; max-width: 40rem; margin: 3rem auto; padding: 0 1rem; line-height: 1.5; color: #1f2328; }
-  h1 { font-size: 1.6rem; }
-  a { color: #0969da; }
-</style>
+<title>Personal OAuth apps</title>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<h1>pi-backup</h1>
-<p>pi-backup is a personal, single-user Google OAuth app. It lets <a href="https://rclone.org/">rclone</a>,
-running on its owner's Raspberry Pi at home, keep a daily read-only copy of the owner's own Google Drive,
-as a backup.</p>
+<h1>Personal OAuth apps</h1>
+<p>These are small personal apps that sign in with Google (OAuth) on behalf of their owner only.
+None of them is a public service, and none is offered to anyone else. Each has its own homepage and
+privacy policy.</p>
 <ul>
-  <li>It asks only for read-only access to Google Drive (<code>drive.readonly</code>): it can never change or delete anything in Drive.</li>
-  <li>The copy stays on the owner's Raspberry Pi. Nothing is sent anywhere else, and nobody else uses this app.</li>
-  <li>It isn't a public service, and there is nothing to sign up for.</li>
+  <li><a href="pi-backup/">pi-backup</a>: a daily read-only backup of the owner's Google Drive to their
+    Raspberry Pi. <a href="pi-backup/privacy.html">Privacy policy</a>.</li>
 </ul>
-<p><a href="privacy.html">Privacy policy</a></p>
+<p>Questions: open an issue at
+<a href="https://github.com/pasienkiewicz/oauth-pages/issues">github.com/pasienkiewicz/oauth-pages</a>.</p>
 </body>
 </html>
